@@ -4,6 +4,7 @@ import QuoteForm from '../components/QuoteForm'
 import SavingsCalculator from '../components/SavingsCalculator'
 import SolarLoans from '../components/SolarLoans'
 import { useSeo } from '../seo'
+import { PHONE_TEL, PHONE_DISPLAY } from '../contact'
 
 // Brand palette (from logo)
 // Sun orange  : #F5A623
@@ -92,8 +93,8 @@ function FAQItem({ q, a }) {
 
 export default function Home() {
   useSeo({
-    title: 'Rooftop Solar Panels in Pune & Sangamner | Suncore Green Energy',
-    description: 'Rooftop solar installation in Pune & Sangamner with Waaree, Adani & Tata panels. Up to ₹78,000 PM Surya Ghar subsidy, free site survey, net metering & EMI options.',
+    title: 'Rooftop Solar Panels in Pune & Ahilyanagar | Suncore Green Energy',
+    description: 'Rooftop solar installation in Pune & Ahilyanagar with Waaree, Adani & Tata panels. Up to ₹78,000 PM Surya Ghar subsidy, free site survey, net metering & EMI options.',
     path: '/',
   })
   const { hash, key } = useLocation()
@@ -149,10 +150,10 @@ export default function Home() {
                 Explore Products
               </Link>
               <a
-                href="tel:9096900576"
+                href={PHONE_TEL}
                 className="border-2 border-white text-white font-bold px-8 py-3 rounded-lg hover:bg-white/10 transition-colors"
               >
-                📞 +91 90969 00576
+                📞 {PHONE_DISPLAY}
               </a>
             </div>
 
@@ -321,11 +322,11 @@ export default function Home() {
           <p className="text-white/90 text-lg mb-8">Get a free site survey and customised quote today. No obligation, no pressure.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:9096900576"
+              href={PHONE_TEL}
               className="font-bold px-8 py-3 rounded-lg shadow-lg transition-colors"
               style={{ background: '#1E5C8E', color: '#fff' }}
             >
-              📞 Call Now: +91 90969 00576
+              📞 Call Now: {PHONE_DISPLAY}
             </a>
             <Link
               to="/about"

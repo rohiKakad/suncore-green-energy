@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useSeo } from '../seo'
+import { PHONE_TEL, PHONE_DISPLAY } from '../contact'
 
 const brands = [
   {
@@ -276,8 +277,8 @@ export default function Products() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Not Sure Which System to Choose?</h2>
           <p className="text-white/90 mb-8">Our solar experts will assess your energy needs and recommend the perfect system for your home or business.</p>
-          <a href="tel:9096900576" className="font-bold px-8 py-3 rounded-lg shadow-lg inline-block transition-colors" style={{ background: '#fff', color: '#1E5C8E' }}>
-            📞 Call +91 90969 00576 for Free Consultation
+          <a href={PHONE_TEL} className="font-bold px-8 py-3 rounded-lg shadow-lg inline-block transition-colors" style={{ background: '#fff', color: '#1E5C8E' }}>
+            📞 Call {PHONE_DISPLAY} for Free Consultation
           </a>
         </div>
       </section>

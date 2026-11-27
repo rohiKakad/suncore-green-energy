@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import Logo from './Logo'
 import InstagramIcon from './InstagramIcon'
-import { INSTAGRAM_URL, INSTAGRAM_HANDLE } from '../contact'
+import { INSTAGRAM_URL, INSTAGRAM_HANDLE, PHONE_TEL, PHONE_DISPLAY, PHONE2_TEL, PHONE2_DISPLAY } from '../contact'
 
 export default function Footer() {
   return (
@@ -63,11 +63,15 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <span style={{ color: '#F5A623' }} className="mt-0.5">📍</span>
-                <span><strong className="text-white">Sangamner:</strong> 1st Floor, Vishwkarma Building, Opp. Main Gate Market Yard, Sangamner, Ahilyanagar, Maharashtra – 422605</span>
+                <span><strong className="text-white">Ahilyanagar:</strong> 1st Floor, Vishwkarma Building, Opp. Main Gate Market Yard, Sangamner, Ahilyanagar, Maharashtra – 422605</span>
               </li>
               <li className="flex items-center gap-2">
                 <span style={{ color: '#F5A623' }}>📞</span>
-                <a href="tel:9096900576" className="hover:text-sun-400 transition-colors">+91 90969 00576</a>
+                <span>
+                  <a href={PHONE_TEL} className="hover:text-sun-400 transition-colors">{PHONE_DISPLAY}</a>
+                  {' / '}
+                  <a href={PHONE2_TEL} className="hover:text-sun-400 transition-colors">{PHONE2_DISPLAY}</a>
+                </span>
               </li>
               <li className="flex items-center gap-2">
                 <span style={{ color: '#F5A623' }}>✉️</span>

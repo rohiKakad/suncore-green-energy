@@ -2,11 +2,12 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { LogoMark } from '../components/Logo'
 import InstagramIcon from '../components/InstagramIcon'
-import { INSTAGRAM_URL, INSTAGRAM_HANDLE } from '../contact'
+import { INSTAGRAM_URL, INSTAGRAM_HANDLE, PHONE_TEL, PHONE_DISPLAY, PHONE2_TEL, PHONE2_DISPLAY } from '../contact'
 import { useSeo } from '../seo'
 
 const team = [
   { name: 'Rohidas Kakad',  role: 'Founder & CEO',        exp: '8+ years in renewable energy',    avatar: 'RK' },
+  { name: 'Sagar Walke',    role: 'Director',             exp: '6+ years in solar projects',       avatar: 'SW' },
   { name: 'Kisan Erande',   role: 'Director',             exp: '5+ years in solar projects',       avatar: 'KE' },
   { name: 'Kiran Sagar',    role: 'Lead Solar Engineer',  exp: '4+ years in solar installation',  avatar: 'KS' },
 ]
@@ -30,7 +31,7 @@ const values = [
 export default function AboutUs() {
   useSeo({
     title: 'About Us – Trusted Solar Company in Pune | Suncore Green Energy',
-    description: 'Suncore Green Energy has completed 100+ rooftop solar installations and 1000 KW+ of capacity across Pune and Sangamner. Meet our team and see our offices.',
+    description: 'Suncore Green Energy has completed 100+ rooftop solar installations and 1000 KW+ of capacity across Pune and Ahilyanagar. Meet our team and see our offices.',
     path: '/about',
   })
   return (
@@ -136,7 +137,7 @@ export default function AboutUs() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="section-title">Meet Our Team</h2>
           <p className="section-subtitle">Experienced professionals dedicated to your solar journey</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
             {team.map((member, i) => (
               <div key={i} className="card p-6 text-center">
                 <div className="w-20 h-20 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4"
@@ -156,7 +157,7 @@ export default function AboutUs() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="section-title">Find Us in Pune &amp; Sangamner</h2>
+            <h2 className="section-title">Find Us in Pune &amp; Ahilyanagar</h2>
             <p className="section-subtitle">Visit our offices or reach out – we're always happy to help</p>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
@@ -176,7 +177,7 @@ export default function AboutUs() {
                 </div>
                 <div className="card p-6">
                   <h3 className="font-bold text-gray-800 text-lg mb-4 flex items-center gap-2">
-                    <span style={{ color: '#F5A623' }}>📍</span> Sangamner Office
+                    <span style={{ color: '#F5A623' }}>📍</span> Ahilyanagar Office
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
                     1st Floor, Vishwkarma Building,<br />
@@ -193,8 +194,14 @@ export default function AboutUs() {
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
                     <span style={{ color: '#1A8BD4' }}>📱</span>
-                    <a href="tel:9096900576" className="text-gray-700 font-medium transition-colors hover:underline" style={{ color: '#1E5C8E' }}>
-                      +91 90969 00576
+                    <a href={PHONE_TEL} className="text-gray-700 font-medium transition-colors hover:underline" style={{ color: '#1E5C8E' }}>
+                      {PHONE_DISPLAY}
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <span style={{ color: '#1A8BD4' }}>📱</span>
+                    <a href={PHONE2_TEL} className="text-gray-700 font-medium transition-colors hover:underline" style={{ color: '#1E5C8E' }}>
+                      {PHONE2_DISPLAY}
                     </a>
                   </div>
                   <div className="flex items-center gap-3">
@@ -243,7 +250,7 @@ export default function AboutUs() {
             </div>
             <div className="card overflow-hidden" style={{ minHeight: '380px' }}>
               <iframe
-                title="Suncore Green Energy – Sangamner"
+                title="Suncore Green Energy – Ahilyanagar"
                 src="https://maps.google.com/maps?q=Market%20Yard%20Main%20Gate%2C%20Sangamner%2C%20Maharashtra%20422605&output=embed"
                 width="100%" height="380"
                 style={{ border: 0 }}
@@ -262,7 +269,7 @@ export default function AboutUs() {
           <h2 className="text-3xl font-bold mb-4">Let's Build a Greener Pune Together</h2>
           <p className="text-white/90 mb-8">Join 100+ happy customers who trust Suncore for their solar needs.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href="tel:9096900576" className="font-bold px-8 py-3 rounded-lg shadow-lg transition-colors" style={{ background: '#F5A623', color: '#fff' }}>
+            <a href={PHONE_TEL} className="font-bold px-8 py-3 rounded-lg shadow-lg transition-colors" style={{ background: '#F5A623', color: '#fff' }}>
               📞 Call Us Now
             </a>
             <Link to="/products" className="border-2 border-white text-white font-bold px-8 py-3 rounded-lg hover:bg-white/10 transition-colors">

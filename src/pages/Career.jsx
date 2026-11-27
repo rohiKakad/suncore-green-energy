@@ -11,7 +11,7 @@ export const openings = [
   },
   {
     title: 'Customer Support Executive',
-    type: 'Full-time', location: 'Pune / Sangamner', experience: '0–2 years',
+    type: 'Full-time', location: 'Pune / Ahilyanagar', experience: '0–2 years',
     description: 'Handle customer queries, schedule site visits, coordinate with installation teams, and ensure post-installation satisfaction.',
     skills: ['Communication', 'CRM Tools', 'Problem Solving', 'Marathi/Hindi/English'],
   },
@@ -28,8 +28,8 @@ const perks = [
 
 export default function Career() {
   useSeo({
-    title: 'Careers – Solar Jobs in Pune & Sangamner | Suncore Green Energy',
-    description: 'Join Suncore Green Energy. Current openings: Sales Executive (Pune) and Customer Support Executive (Pune / Sangamner). Apply online with your resume.',
+    title: 'Careers – Solar Jobs in Pune & Ahilyanagar | Suncore Green Energy',
+    description: 'Join Suncore Green Energy. Current openings: Sales Executive (Pune) and Customer Support Executive (Pune / Ahilyanagar). Apply online with your resume.',
     path: '/career',
   })
   const navigate = useNavigate()
@@ -46,7 +46,7 @@ export default function Career() {
           </p>
           <div className="mt-8 inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-medium" style={{ background: 'rgba(255,255,255,0.2)' }}>
             <span className="w-2 h-2 rounded-full animate-pulse" style={{ background: '#1A8BD4' }}></span>
-            {openings.length} Open Positions in Pune &amp; Sangamner
+            {openings.length} Open Positions in Pune &amp; Ahilyanagar
           </div>
         </div>
       </section>
